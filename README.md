@@ -1,11 +1,11 @@
 # Portfólio Pessoal — Jonnas Ramos
 
-Portfólio web desenvolvido como parte da minha formação em desenvolvimento Front-end no **Programa Trilhas**, reunindo projetos práticos construídos com **HTML5**, **CSS3** e **JavaScript**.
+Portfólio web desenvolvido como parte da minha formação em desenvolvimento Front-end no **Programa Trilhas**, reunindo projetos práticos construídos com **HTML5**, **CSS3** e **JavaScript** para apresentar minha evolução e trabalhos ao mercado.
 
 ## 🌐 Acesso Online
 
-- **Portfólio:** `https://jonnas177.github.io/meu-portfolio/`
-- **Página de Projetos:** `https://jonnas177.github.io/meu-portfolio/projetos.html`
+- **Portfólio:** https://jonnas177.github.io/meu-portfolio/
+- **Página de Projetos:** https://jonnas177.github.io/meu-portfolio/projetos.html
 
 ## 🚀 Projetos em Destaque
 
@@ -29,7 +29,13 @@ Portfólio web desenvolvido como parte da minha formação em desenvolvimento Fr
 - **JavaScript** (nos projetos interativos)
 - **Git e GitHub** (versionamento e publicação via GitHub Pages)
 
+## ▶️ Como Visualizar
+
+- **Online:** acesse diretamente https://jonnas177.github.io/meu-portfolio/ no navegador.
+- **Localmente:** clone o repositório (`git clone https://github.com/jonnas177/meu-portfolio.git`) e abra o arquivo `index.html` no navegador.
+
 ## 📫 Contato
 
 - **GitHub:** https://github.com/jonnas177
+- **LinkedIn:** https://www.linkedin.com/in/jonnas-mauro-ramos-ferraz-545a411bb/
 - **E-mail:** ramosjonnas17@gmail.com
