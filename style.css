@@ -1,21 +1,31 @@
-
 /* Configurações gerais da página */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     padding: 30px;
-    font-family: Arial, sans-serif;
-    background-color:  #f2f4f8;
-    color: #222222;
+    background-color: #f3f5fb;
+    color: #252b3a;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
 }
 
 /* Área principal do perfil */
 .perfil {
+    max-width: 720px;
+    margin: 70px auto;
+    padding: 55px 30px;
     text-align: center;
     background-color: #ffffff;
-    padding: 40px 20px;
-    border-radius: 16px;
-    max-width: 800px;
-    margin: 0 auto 30px;
+    border: 1px solid #e3e8f2;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(35, 55, 95, 0.08);
 }
 
 /* Foto de perfil */
@@ -27,31 +37,68 @@ body {
     margin-bottom: 15px;
 }
 
-/* Título principal */
+/* Títulos */
 h1 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #263f78;
+    font-size: 38px;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
     color: #304c89;
-    font-size: 36px;
 }
 
 /* Texto do perfil */
 .perfil p {
+    color: #5d6578;
     font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
 }
 
 /* Links com aparência de botão */
 nav a {
     display: inline-block;
     background-color: #304c89;
-    color: white;
+    color: #ffffff;
     text-decoration: none;
     padding: 12px 18px;
     margin: 8px 4px;
     border-radius: 8px;
 }
 
-/* Efeito ao passar o mouse */
 nav a:hover {
     background-color: #20345f;
+}
+
+/* Menu da página inicial */
+.menu-principal {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 320px;
+    margin: 0 auto;
+}
+
+.menu-principal a {
+    display: block;
+    margin: 0;
+    padding: 14px 18px;
+    background-color: #304c89;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.menu-principal a:hover {
+    background-color: #20345f;
+    transform: translateY(-2px);
 }
 
 /* Seções de conteúdo */
@@ -59,61 +106,16 @@ section {
     max-width: 800px;
     margin: 20px auto;
     padding: 25px;
-    background-color: white;
+    background-color: #ffffff;
     border-radius: 12px;
-}
-
-/* Títulos das seções */
-h2 {
-    color: #304c89;
-}
-
-/* Ajustes para telas menores, como celulares */
-@media (max-width: 600px) {
-    body {
-        padding: 15px;
-    }
-
-    .perfil {
-        padding: 30px 15px;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    nav a {
-        display: block;
-        margin: 10px 0;
-    }
-
-    section {
-        padding: 20px;
-    }
-}
-
-/* Transição suave ao navegar pelas seções */
-html {
-    scroll-behavior: smooth;
-}
-
-/* Espaçamento entre as seções */
-section {
     line-height: 1.6;
 }
 
-/* Aparência dos textos da apresentação */
 #sobre p {
     font-size: 16px;
     line-height: 1.8;
     text-align: justify;
     margin-bottom: 16px;
-}
-
-/* Espaço entre os títulos e os textos */
-section h2 {
-    margin-top: 0;
-    margin-bottom: 20px;
 }
 
 /* Organização dos cartões de projetos */
@@ -124,26 +126,23 @@ section h2 {
     margin-top: 20px;
 }
 
-/* Aparência de cada projeto */
 .cartao-projeto {
+    margin-top: 22px;
     padding: 22px;
-    background-color: #f8f9fc;
-    border: 1px solid #dce2ee;
+    background-color: #f8f9fd;
+    border: 1px solid #e3e8f2;
     border-radius: 12px;
 }
 
-/* Título dos cartões */
 .cartao-projeto h3 {
     color: #304c89;
     margin-top: 0;
 }
 
-/* Texto dos cartões */
 .cartao-projeto p {
     line-height: 1.7;
 }
 
-/* Status dos projetos */
 .status-projeto {
     display: inline-block;
     margin-top: 10px;
@@ -154,26 +153,22 @@ section h2 {
     font-size: 13px;
 }
 
-/* Cartões empilhados em telas pequenas */
-@media (max-width: 600px) {
-    .lista-projetos {
-        grid-template-columns: 1fr;
-    }
-}
-
 /* Conteúdo das páginas internas */
 .conteudo-pagina {
     max-width: 800px;
-    margin: 30px auto;
+    margin: 40px auto;
     padding: 35px;
     background-color: #ffffff;
+    border: 1px solid #e3e8f2;
     border-radius: 16px;
     line-height: 1.8;
+    box-shadow: 0 10px 30px rgba(35, 55, 95, 0.06);
 }
 
-/* Títulos das páginas internas */
 .conteudo-pagina h1 {
     margin-top: 0;
+    color: #263f78;
+    font-size: 32px;
 }
 
 /* Botão de voltar */
@@ -191,143 +186,7 @@ section h2 {
     background-color: #20345f;
 }
 
-/* Ajustes para celulares */
-@media (max-width: 600px) {
-    .conteudo-pagina {
-        padding: 22px;
-    }
-}
-
-/* Identidade visual do portfólio */
-body {
-    background: #f3f5fb;
-    color: #252b3a;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-/* Cartão central da página inicial */
-.perfil {
-    max-width: 720px;
-    margin: 70px auto;
-    padding: 55px 30px;
-    background: #ffffff;
-    border: 1px solid #e3e8f2;
-    border-radius: 22px;
-    box-shadow: 0 12px 35px rgba(35, 55, 95, 0.08);
-}
-
-/* Título principal */
-.perfil h1 {
-    margin-top: 0;
-    margin-bottom: 15px;
-    color: #263f78;
-    font-size: 38px;
-}
-
-/* Descrição abaixo do nome */
-.perfil p {
-    color: #5d6578;
-    line-height: 1.7;
-    margin-bottom: 30px;
-}
-
-/* Menu da página inicial */
-.menu-principal {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    max-width: 320px;
-    margin: 0 auto;
-}
-
-/* Botões do menu */
-.menu-principal a {
-    display: block;
-    margin: 0;
-    padding: 14px 18px;
-    background: #304c89;
-    color: #ffffff;
-    text-align: center;
-    text-decoration: none;
-    border-radius: 10px;
-    font-weight: bold;
-    transition: background-color 0.2s, transform 0.2s;
-}
-
-/* Efeito ao passar o mouse */
-.menu-principal a:hover {
-    background: #20345f;
-    transform: translateY(-2px);
-}
-
-/* Adaptação para celulares */
-@media (max-width: 600px) {
-    .perfil {
-        margin: 25px auto;
-        padding: 38px 20px;
-    }
-
-    .perfil h1 {
-        font-size: 30px;
-    }
-}
-
-/* Cartões das páginas internas */
-.conteudo-pagina {
-    margin: 40px auto;
-    padding: 35px;
-    border: 1px solid #e3e8f2;
-    box-shadow: 0 10px 30px rgba(35, 55, 95, 0.06);
-}
-
-/* Títulos das páginas internas */
-.conteudo-pagina h1 {
-    color: #263f78;
-    font-size: 32px;
-}
-
-/* Cartões de projetos e certificados */
-.cartao-projeto {
-    margin-top: 22px;
-    background: #f8f9fd;
-    border-color: #e3e8f2;
-}
-
-/* Espaçamento em telas pequenas */
-@media (max-width: 600px) {
-    .conteudo-pagina {
-        margin: 20px auto;
-        padding: 22px;
-    }
-
-    .conteudo-pagina h1 {
-        font-size: 27px;
-    }
-}
-
-/* Rodapé do portfólio */
-.rodape {
-    max-width: 800px;
-    margin: 30px auto 20px;
-    padding: 20px;
-    text-align: center;
-    color: #5d6578;
-    font-size: 14px;
-}
-
-/* Links do rodapé */
-.rodape a {
-    color: #304c89;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 0 8px;
-}
-
-.rodape a:hover {
-    text-decoration: underline;
-}
-```css
-```css
+/* Redes sociais */
 .redes-sociais {
     display: flex;
     justify-content: center;
@@ -347,4 +206,63 @@ body {
     color: #1e40af;
     text-decoration: underline;
 }
-```
+
+/* Rodapé do portfólio */
+.rodape {
+    max-width: 800px;
+    margin: 30px auto 20px;
+    padding: 20px;
+    text-align: center;
+    color: #5d6578;
+    font-size: 14px;
+}
+
+.rodape a {
+    color: #304c89;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 8px;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+}
+
+/* Ajustes para telas menores, como celulares */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .perfil {
+        margin: 25px auto;
+        padding: 38px 20px;
+    }
+
+    h1,
+    .perfil h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .lista-projetos {
+        grid-template-columns: 1fr;
+    }
+
+    .conteudo-pagina {
+        margin: 20px auto;
+        padding: 22px;
+    }
+
+    .conteudo-pagina h1 {
+        font-size: 27px;
+    }
+}
